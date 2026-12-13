@@ -1,0 +1,9 @@
+public/updates/config.local
+data/users/*.json
+node_modules/
+.env
+
+# Dados locais e uploads (não subir para o GitHub)
+data/
+public/apks/
+*.log
